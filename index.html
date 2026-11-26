@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="พื้นที่ธรรมะส่วนบุคคล ฟังเสียงธรรม บทสวดมนต์ และเข้าถึงแหล่งเรียนรู้พระพุทธศาสนา">
+<meta name="theme-color" content="#55432e">
+<title>ธรรมะส่วนบุคคล | ฟังธรรมและภาวนา</title>
+<style>
+:root{--ink:#30291f;--muted:#766b5b;--gold:#b38a4a;--cream:#fbf7ef;--paper:#fffdf8;--line:#eadfcd;--green:#65765b;--shadow:0 12px 32px #4a382014}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+.topline{background:#4c3b2a;color:#f7ead3;text-align:center;padding:7px 14px;font-size:13px;letter-spacing:.04em}
+header{background:#fffdf8ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.head{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px 0}.brand{display:flex;align-items:center;gap:12px}.mark{width:43px;height:43px;border:1px solid #d6bd8e;border-radius:50%;display:grid;place-items:center;color:#98723b;font-size:24px}.brand b{display:block;font-family:Georgia,serif;font-size:21px}.brand small{display:block;color:var(--muted);font-size:11px}.nav{display:flex;gap:16px;flex-wrap:wrap;padding:0 0 12px}.nav a{font-size:13px;color:#665642}.nav a:hover{color:#a47b3d}
+.hero{padding:45px 0 30px;background:radial-gradient(ellipse at 80% 15%,#e9d9b7 0,transparent 35%),linear-gradient(135deg,#f8f0e1,#fffdf8 60%,#efe4d1)}.hero h1{font:clamp(32px,5vw,50px)/1.25 Georgia,"Noto Serif Thai",serif;color:#4b3927;margin:0 0 10px}.hero p{color:var(--muted);max-width:720px;margin:0}.eyebrow{color:#92703d;font-size:12px;letter-spacing:.15em;font-weight:700}
+section{padding:32px 0}.section-title{margin:0 0 5px;font:29px Georgia,"Noto Serif Thai",serif;color:#4b3927}.sub{margin:0 0 20px;color:var(--muted);font-size:14px}
+.player-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:stretch}.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:var(--shadow)}.now{background:linear-gradient(145deg,#5b4934,#342a20);color:#fff7e9;border-radius:14px;padding:20px;margin-bottom:15px}.now .eyebrow{color:#e4c58a}.now h3{font-size:20px;margin:6px 0}.now p{margin:0;color:#ddceb6;font-size:13px}.audio{width:100%;margin:8px 0 0;accent-color:#b38a4a}.controls{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.btn{border:0;border-radius:24px;background:#765b38;color:white;padding:9px 16px;cursor:pointer;font-weight:600}.btn.light{background:#f1e6d2;color:#59452c}.btn:disabled{opacity:.45;cursor:not-allowed}.status{font-size:12px;color:var(--muted);margin-top:10px;min-height:20px}.tracklist{display:grid;gap:9px}.track{display:flex;gap:12px;align-items:center;text-align:left;border:1px solid var(--line);border-radius:12px;background:#fff;padding:12px;cursor:pointer;color:var(--ink);width:100%}.track:hover,.track.active{border-color:#b38a4a;background:#fbf4e8}.track .num{width:35px;height:35px;flex:0 0 35px;border-radius:50%;display:grid;place-items:center;background:#f1e6d2;color:#8b6b39;font-weight:700}.track b{display:block;font-size:14px}.track small{color:var(--muted);font-size:12px}.playlist-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.playlist-tools input{width:100%;min-width:0;border:1px solid var(--line);border-radius:22px;padding:8px 12px;background:white}.file-label{font-size:12px;color:var(--muted);white-space:nowrap}
+.note{background:#f3ecdf;border-left:3px solid var(--gold);padding:13px 16px;border-radius:8px;color:#665642;font-size:13px;margin-top:15px}
+.resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.resource{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}.resource .ico{font-size:24px}.resource h3{font-size:16px;margin:7px 0}.resource p{font-size:13px;color:var(--muted);margin:0 0 10px}.resource a{color:#8c6937;font-weight:700;font-size:13px}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.category{padding:11px 13px;border:1px solid var(--line);background:var(--paper);border-radius:11px;font-size:13px}.category:hover{border-color:#c7a66d;background:#fffaf0}
+footer{background:#342a20;color:#eee2cf;padding:32px 0 18px;margin-top:24px}.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:25px}.footer h3{color:#e4c58a;font-size:15px}.footer p,.footer a{color:#d2c3ac;font-size:13px}.footer a{display:block;margin:5px 0}.copyright{border-top:1px solid #ffffff20;margin-top:22px;padding-top:14px;color:#b9a991;font-size:12px;text-align:center}
+@media(max-width:760px){.player-wrap{grid-template-columns:1fr}.resource-grid{grid-template-columns:1fr 1fr}.category-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.nav{gap:10px}}
+@media(max-width:520px){.head{align-items:flex-start}.brand b{font-size:18px}.nav{gap:8px 13px}.resource-grid,.footer-grid{grid-template-columns:1fr}.hero{padding:34px 0 24px}.panel{padding:14px}}
+</style>
+</head>
+<body>
+<div class="topline">สพฺพทานํ ธมฺมทานํ ชินาติ • การให้ธรรมะเป็นทาน ย่อมชนะการให้ทั้งปวง</div>
+<header><div class="wrap">
+  <div class="head"><a class="brand" href="#home"><span class="mark">☸</span><span><b>ธรรมะส่วนบุคคล</b><small>พื้นที่ฟังธรรม สวดมนต์ และเจริญสติ</small></span></a></div>
+  <nav class="nav"><a href="#home">หน้าแรก</a><a href="#player">ฟังเสียงธรรม</a><a href="#resources">แหล่งธรรมะ</a><a href="#categories">หมวดธรรมะ</a><a href="#contact">ติดต่อ</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+ <div class="eyebrow">PERSONAL DHAMMA SPACE</div>
+ <h1>แสงแห่งธรรม<br>นำทางใจให้สงบ</h1>
+ <p>พื้นที่ส่วนบุคคลสำหรับฟังเสียงธรรม บทสวดมนต์ และรวบรวมแหล่งเรียนรู้พระพุทธศาสนา เปิดฟังได้จากอุปกรณ์ของคุณ</p>
+</div></section>
+
+<section id="player"><div class="wrap">
+ <div class="eyebrow">LISTEN & PRACTICE</div><h2 class="section-title">เครื่องเล่นเสียงธรรมะ</h2>
+ <p class="sub">โหลดรายการเริ่มต้นจาก <b>dhamma.m3u</b> และเลือกฟังไฟล์เสียง MP3 ที่จัดเตรียมไว้</p>
+ <div class="player-wrap">
+  <div class="panel">
+   <div class="now"><div class="eyebrow">กำลังเลือกฟัง</div><h3 id="currentTitle">กำลังโหลดรายการ...</h3><p id="currentDesc">เลือกเสียงธรรมะจากรายการด้านข้าง</p></div>
+   <audio id="audio" class="audio" controls preload="metadata"></audio>
+   <div class="controls"><button class="btn" id="prevBtn">ย้อนกลับ</button><button class="btn" id="playBtn">เล่น / หยุด</button><button class="btn" id="nextBtn">รายการถัดไป</button></div>
+   <div class="status" id="status" role="status">กำลังอ่าน iptv.m3u ...</div>
+   <div class="note">หมายเหตุ: เบราว์เซอร์ส่วนใหญ่ไม่อนุญาตให้เล่นเสียงอัตโนมัติจนกว่าผู้ใช้จะกดปุ่มเล่น กรุณากด Play เพื่อเริ่มฟัง</div>
+  </div>
+  <div class="panel">
+   <div class="playlist-tools"><b>รายการเสียง / IPTV</b><span class="file-label">ค่าเริ่มต้น: iptv.m3u</span></div>
+   <div id="tracks" class="tracklist" aria-live="polite"></div>
+   <div class="controls"><button class="btn light" id="reloadBtn">โหลด iptv.m3u ใหม่</button><label class="btn light" for="m3uFile">เปิดไฟล์ M3U</label><input id="m3uFile" type="file" accept=".m3u,.m3u8,audio/*" hidden></div>
+   <p class="status">รองรับ MP3 และลิงก์สตรีมทั่วไป; HLS (.m3u8) ใช้ hls.js ในเบราว์เซอร์ที่รองรับ</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="soft" id="resources"><div class="wrap">
+ <div class="eyebrow">DHAMMA DIRECTORY</div><h2 class="section-title">แหล่งธรรมะออนไลน์</h2><p class="sub">ลิงก์จากเว็บไซต์เดิมที่เก็บไว้เพื่ออ่าน ศึกษา และค้นคว้าเพิ่มเติม</p>
+ <div class="resource-grid">
+  <article class="resource"><div class="ico">📚</div><h3>พระไตรปิฎกออนไลน์ 84000.org</h3><p>อ่านและค้นพระไตรปิฎก อรรถกถา และพจนานุกรมพุทธศาสน์</p><a href="https://84000.org/" target="_blank" rel="noopener">เข้าสู่เว็บไซต์ ↗</a></article>
+  <article class="resource"><div class="ico">🌿</div><h3>ธรรมะไทย (DhammaThai)</h3><p>บทความธรรมะ บทสวดมนต์ เสียงธรรม นิทานชาดก และข้อมูลวัด</p><a href="https://www.dhammathai.org/" target="_blank" rel="noopener">เข้าสู่เว็บไซต์ ↗</a></article>
+  <article class="resource"><div class="ico">📖</div><h3>มูลนิธิพระไตรปิฎกเพื่อประชาชน</h3><p>แหล่งศึกษาออนไลน์และพระไตรปิฎกฉบับสำหรับประชาชน</p><a href="https://tptk.org/" target="_blank" rel="noopener">เข้าสู่เว็บไซต์ ↗</a></article>
+ </div>
+</div></section>
+
+<section id="categories"><div class="wrap"><div class="eyebrow">EXPLORE DHAMMA</div><h2 class="section-title">หมวดธรรมะที่น่าสนใจ</h2><p class="sub">ทางลัดไปยังหัวข้อค้นคว้าเพิ่มเติม</p>
+ <div class="category-grid" id="categoryGrid"></div>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap"><div class="footer-grid">
+ <div><div class="brand"><span class="mark">☸</span><span><b style="color:#f3dfba">ธรรมะส่วนบุคคล</b><small style="color:#c9b99e">PERSONAL DHAMMA SPACE</small></span></div><p>พื้นที่รวบรวมสื่อและลิงก์เพื่อการศึกษา เผยแผ่ และสืบสานพระพุทธศาสนา</p></div>
+ <div><h3>เมนูเว็บไซต์</h3><a href="#home">หน้าแรก</a><a href="#player">ฟังเสียงธรรม</a><a href="#resources">แหล่งธรรมะออนไลน์</a><a href="#categories">หมวดธรรมะ</a></div>
+ <div><h3>ติดต่อและสนับสนุน</h3><a href="mailto:dhammakanchana@gmail.com">อีเมล: dhammakanchana@gmail.com</a><a href="https://www.facebook.com/profile.php?id=61596602806511" target="_blank" rel="noopener noreferrer">Facebook: ติดต่อทีมงาน ↗</a><a href="#contact">Donation / ร่วมสนับสนุน</a><a href="#contact">ทีมงานธรรมะ</a></div>
+ </div><div class="copyright">© <span id="year"></span> ธรรมะส่วนบุคคล · สร้างขึ้นเพื่อการศึกษาและเผยแผ่ธรรมะ</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<script>
+const audio=document.getElementById('audio');
+const tracksEl=document.getElementById('tracks');
+const statusEl=document.getElementById('status');
+let tracks=[], current=-1, hls=null;
+const fallback=[
+ {title:'01 ตายคือไม่ตาย - ภัทธิรา',url:'media/01 ตายคือไม่ตาย - ภัทธิรา.mp3',desc:'เสียงธรรมะจากไฟล์เสียงที่แนบมา'},
+ {title:'02 บทสวดทำวัตรเย็น',url:'media/02 บทสวดทำวัตรเย็น.mp3',desc:'บทสวดทำวัตรเย็น'}
+];
+function parseM3U(text){
+ const lines=text.replace(/^\uFEFF/,'').split(/\r?\n/);const out=[];let title='';
+ for(const raw of lines){const line=raw.trim();if(!line)continue;
+  if(line.startsWith('#EXTINF')){title=line.includes(',')?line.slice(line.indexOf(',')+1).trim():'รายการสื่อ';continue}
+  if(line.startsWith('#'))continue;
+  out.push({title:title||line.split('/').pop(),url:line,desc:'จาก iptv.m3u'});title='';
+ }return out;
+}
+function render(){
+ tracksEl.innerHTML='';
+ tracks.forEach((t,i)=>{const b=document.createElement('button');b.className='track'+(i===current?' active':'');b.type='button';
+  const n=document.createElement('span');n.className='num';n.textContent=String(i+1).padStart(2,'0');
+  const d=document.createElement('span');const strong=document.createElement('b');strong.textContent=t.title;const small=document.createElement('small');small.textContent=t.desc||t.url;d.append(strong,small);b.append(n,d);b.addEventListener('click',()=>playTrack(i));tracksEl.append(b);
+ });
+}
+function cleanupHls(){if(hls){hls.destroy();hls=null}}
+function playTrack(i){
+ if(i<0||i>=tracks.length)return;current=i;const t=tracks[i];cleanupHls();audio.pause();audio.removeAttribute('src');audio.load();
+ document.getElementById('currentTitle').textContent=t.title;document.getElementById('currentDesc').textContent=t.desc||'กำลังเล่นสื่อที่เลือก';render();
+ const url=t.url;
+ if(/\.m3u8($|\?)/i.test(url)&&window.Hls&&Hls.isSupported()){
+  hls=new Hls();hls.loadSource(url);hls.attachMedia(audio);hls.on(Hls.Events.MANIFEST_PARSED,()=>audio.play().catch(()=>{}));
+ }else if(/\.m3u8($|\?)/i.test(url)&&audio.canPlayType('application/vnd.apple.mpegurl')){audio.src=url;audio.play().catch(()=>{});}
+ else{audio.src=url;audio.play().catch(()=>{});}
+ statusEl.textContent='เลือกแล้ว: '+t.title;
+}
+async function loadDefault(){
+ statusEl.textContent='กำลังโหลด iptv.m3u ...';
+ try{const r=await fetch('iptv.m3u',{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);
+  const parsed=parseM3U(await r.text());if(!parsed.length)throw new Error('ไม่พบรายการในไฟล์');
+  tracks=parsed;statusEl.textContent='โหลด iptv.m3u สำเร็จ '+tracks.length+' รายการ';
+ }catch(e){tracks=fallback;statusEl.textContent='ไม่สามารถอ่าน iptv.m3u ได้ ('+e.message+') แสดงรายการเสียงภายในเว็บแทน';}
+ render();if(tracks.length)playTrack(0);
+}
+document.getElementById('playBtn').onclick=()=>{if(current<0&&tracks.length)playTrack(0);else if(audio.paused)audio.play().catch(()=>{});else audio.pause()};
+document.getElementById('prevBtn').onclick=()=>playTrack((current-1+tracks.length)%tracks.length);
+document.getElementById('nextBtn').onclick=()=>playTrack((current+1)%tracks.length);
+document.getElementById('reloadBtn').onclick=loadDefault;
+audio.addEventListener('ended',()=>{if(current<tracks.length-1)playTrack(current+1)});
+document.getElementById('m3uFile').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;tracks=parseM3U(await f.text());current=-1;render();statusEl.textContent='เปิดไฟล์ '+f.name+' สำเร็จ '+tracks.length+' รายการ';if(tracks.length)playTrack(0)});
+document.getElementById('year').textContent=new Date().getFullYear();
+const cats=[['บทสวดมนต์','📿'],['เสียงธรรม','🎧'],['ธรรมะบรรยาย','🎙️'],['พระไตรปิฎก','📚'],['ศีลและการเจริญสติ','🌱'],['สมาธิและวิปัสสนา','🪷'],['กรรมและผลของกรรม','⚖️'],['นิทานชาดก','📜'],['พุทธศาสนสุภาษิต','💡'],['ประวัติพระพุทธเจ้า','☸️'],['สถานปฏิบัติธรรม','🧘'],['ประเพณีและงานบุญ','🌼']];
+document.getElementById('categoryGrid').innerHTML=cats.map(([name,ico])=>`<a class="category" target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent(name+' ธรรมะ')}">${ico}　${name} ↗</a>`).join('');
+loadDefault();
+</script>
+</body></html>
