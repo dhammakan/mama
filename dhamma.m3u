@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1,01ตายคือไม่ตาย - ภัทธิรา
+media/01ตายคือไม่ตาย - ภัทธิรา.mp3
+#EXTINF:-1,02บทสวดทำวัตรเย็น
+media/02บทสวดทำวัตรเย็น.mp3
+#EXTINF:-1,03ทำวัตรเช้า(แปล)_โดยพระมหาศรัณ
+media/03ทำวัตรเช้า(แปล)_โดยพระมหาศรัณ.mp3
+#EXTINF:-1,04ทำวัตรเย็นแปล(ฉบับใหม่)_โดยพระมหาศรัณ
+media/04ทำวัตรเย็นแปล(ฉบับใหม่)_โดยพระมหาศรัณ.mp3
+
+
+
+#EXTM3U
+#EXTINF:-1 tvg-id="hmn.th" tvg-logo="https://s2.imgbb.ws/file/storage-sv2/9KHL0.jpg" group-title="Eduteanment",Home Media Network
+http://chanthai.trueddns.com:35603/hls/hmn.m3u8
+
+#EXTINF:-1 tvg-name="FM 95" tvg-logo="https://s1.imgbb.ws/file/storage-sv1/WFyq9.png" group-title="MCOT Radio",FM 95 - Luk Thung Mahanakorn
+http://rstream.mcot.net:8000/fm95
+#EXTINF:-1 tvg-name="FM 96.5" tvg-logo="https://s2.imgbb.ws/file/storage-sv2/WFsHn.png" group-title="MCOT Radio",FM 96.5 - Thinking Radio
+https://live-org-01-cdn.mcot.net/radiocdn_edge/fm965.stream_aac/chunklist.m3u8
+#EXTINF:-1 tvg-name="FM 97.5" tvg-logo="https://s2.imgbb.ws/file/storage-sv2/WFefZ.jpg" group-title="MCOT Radio",FM 97.5 - MCOT Radio FM 97.5
+http://rstream.mcot.net:8000/fm975
+#EXTINF:-1 tvg-name="FM 99" tvg-logo="https://s2.imgbb.ws/file/storage-sv2/WF2gL.png" group-title="MCOT Radio",FM 99 - Active Radio
+http://rstream.mcot.net:8000/fm99
+#EXTINF:-1 tvg-name="FM 100.5" tvg-logo="https://s2.imgbb.ws/file/storage-sv2/WFWVz.jpg" group-title="MCOT Radio",FM 100.5 - MCOT News FM 100.5
+http://rstream.mcot.net:8000/fm1005
+#EXTINF:-1 tvg-name="FM 107" tvg-logo="https://s1.imgbb.ws/file/storage-sv1/WF2yE.png" group-title="MCOT Radio",FM 107 - MET 107
+http://rstream.mcot.net:8000/fm107
+
+#EXTINF:-1 tvg-name="FM 107.25" tvg-logo="https://s1.imgbb.ws/file/storage-sv1/WFiXW.png" group-title="MCOT Radio",FM Kanchanaburi 107.25 
+https://lb-media.mcot.net/RegionRadio/Kanchanaburi.stream_aac/chunklist_w622980989.m3u8
+#EXTINF:-1 tvg-id="Fm.th" tvg-logo="https://s2.imgbb.ws/file/storage-sv2/WFQGa.jpg" group-title="FM Radio", looktung Lanna
+https://inter.lannaradio.com/radio/8000/radio.mp3
+
+#EXTINF:-1 tvg-id="Fm.th" tvg-logo="https://s2.imgbb.ws/file/storage-sv2/WFTVI.jpg" group-title="FM Radio", Huahin Music Radio
+https://radio10.plathong.net/7008/;stream.mp3
+#EXTINF:-1 tvg-id="Fm.th" tvg-logo="https://s2.imgbb.ws/file/" group-title="FM Radio", looktung Lanna
+https://inter.lannaradio.com/radio/8000/radio.mp3
+
